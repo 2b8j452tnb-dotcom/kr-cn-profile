@@ -29,16 +29,29 @@
 
 ```
 .
-├── index.html   # 페이지 전체 (HTML + CSS + JS 내장 / 页面本体,内联样式与脚本)
-└── README.md    # 설명 문서 / 说明文档
+├── index.html                  # 페이지 전체 (HTML + CSS + JS 내장 / 页面本体,内联样式与脚本)
+├── assets/
+│   ├── screenshot-light.png    # 라이트 테마 실행 화면 / 浅色主题运行截图
+│   └── screenshot-dark.png     # 다크 테마 실행 화면 / 深色主题运行截图
+└── README.md                   # 설명 문서 / 说明文档
 ```
 
-## 4. 수정 안내 / 修改说明
+## 4. 실행 화면 / 运行画面
+
+라이트 테마 / 浅色主题
+
+![라이트 테마 / 浅色主题](assets/screenshot-light.png)
+
+다크 테마 / 深色主题
+
+![다크 테마 / 深色主题](assets/screenshot-dark.png)
+
+## 5. 수정 안내 / 修改说明
 
 - **KO**: `index.html` 안의 이름, 소개 문단, 관심사, 연락처(예시 `hyf@example.com`, GitHub 링크)를 실제 정보로 바꾸면 됩니다.
 - **CN**: 直接修改 `index.html` 里的姓名、介绍段落、兴趣爱好、联系方式(示例 `hyf@example.com` 与 GitHub 链接)即可。
 
-## 5. 참고 / 说明
+## 6. 참고 / 说明
 
 - **KO**: 폰트는 웹 폰트(Noto Sans KR / SC)를 불러오며, 로딩에 실패하면 시스템 기본 한글·중문 폰트로 대체됩니다.
 - **CN**: 字体使用在线字体(Noto Sans KR / SC),加载失败时自动回退到系统韩文/中文字体。
